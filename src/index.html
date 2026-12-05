@@ -1,13 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GoIT · Домашнє завдання</title>
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <!-- Розмітку додавай тут за технічним завданням -->
+    <main>
+      <div class="container">
+        <form class="form">
+          <label>
+            <input
+              class="form-search-field"
+              type="text"
+              name="search-text"
+              placeholder="Search images..."
+              required
+            />
+          </label>
+          <button class="btn" type="submit">Search</button>
+        </form>
+        <ul class="gallery"></ul>
+        <button class="load-more-btn btn">Load more</button>
+        <div class="loader-wrapper"><span class="css-loader"></span></div>
+      </div>
+    </main>
 
     <script type="module" src="./main.js"></script>
   </body>
