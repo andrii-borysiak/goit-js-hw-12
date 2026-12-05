@@ -68,6 +68,7 @@ form.addEventListener('submit', async e => {
       }
     }
   } catch (error) {
+    previousSearchText = '';
     iziToast.error({
       message: error.message,
       backgroundColor: 'rgb(239 64 64)',
