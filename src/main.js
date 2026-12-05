@@ -119,9 +119,14 @@ loadMoreBtn.addEventListener('click', async e => {
   }
 
   hideLoader();
-  const { height: cardHeight } = document
-    .querySelector('.gallery')
-    .firstElementChild.getBoundingClientRect();
+  const gallery = document.querySelector('.gallery');
+
+  if (!gallery) {
+    return;
+  }
+
+  const { height: cardHeight } =
+    gallery.firstElementChild.getBoundingClientRect();
 
   window.scrollBy({ top: cardHeight * 2, behavior: 'smooth' });
 });
